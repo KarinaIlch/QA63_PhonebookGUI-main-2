@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.phonebook.tests.AddContactTests" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-08-15T08:35:07" hostname="MacBook-Pro-Karina.local" time="47.891">
+  <properties/>
+  <testcase name="addContactFromDataProviderWithCsvFilePositiveTest[0](Contact{name='Oliver', phone='1234567890'})" classname="com.phonebook.tests.AddContactTests" time="2.666"/>
+  <testcase name="addContactFromDataProviderWithCsvFilePositiveTest[1](Contact{name='Oliver1', phone='12345678901'})" classname="com.phonebook.tests.AddContactTests" time="1.313"/>
+  <testcase name="addContactFromDataProviderWithCsvFilePositiveTest[2](Contact{name='Oliver2', phone='123456789012345'})" classname="com.phonebook.tests.AddContactTests" time="1.436"/>
+  <system-out><![CDATA[11:35:06.364 [Test worker] INFO  com.phonebook.core.TestBase -- Start test addContactFromDataProviderWithCsvFilePositiveTest with data: [Contact{name='Oliver', phone='1234567890'}]
+11:35:20.584 [Test worker] INFO  com.phonebook.core.TestBase -- PASSED: addContactFromDataProviderWithCsvFilePositiveTest
+11:35:20.587 [Test worker] INFO  com.phonebook.core.TestBase -- Stop test
+11:35:20.587 [Test worker] INFO  com.phonebook.core.TestBase -- ********************************************
+11:35:20.591 [Test worker] INFO  com.phonebook.core.TestBase -- Start test addContactFromDataProviderWithCsvFilePositiveTest with data: [Contact{name='Oliver1', phone='12345678901'}]
+11:35:43.127 [Test worker] INFO  com.phonebook.core.TestBase -- PASSED: addContactFromDataProviderWithCsvFilePositiveTest
+11:35:43.128 [Test worker] INFO  com.phonebook.core.TestBase -- Stop test
+11:35:43.128 [Test worker] INFO  com.phonebook.core.TestBase -- ********************************************
+11:35:43.129 [Test worker] INFO  com.phonebook.core.TestBase -- Start test addContactFromDataProviderWithCsvFilePositiveTest with data: [Contact{name='Oliver2', phone='123456789012345'}]
+11:36:05.820 [Test worker] INFO  com.phonebook.core.TestBase -- PASSED: addContactFromDataProviderWithCsvFilePositiveTest
+11:36:05.820 [Test worker] INFO  com.phonebook.core.TestBase -- Stop test
+11:36:05.820 [Test worker] INFO  com.phonebook.core.TestBase -- ********************************************
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
